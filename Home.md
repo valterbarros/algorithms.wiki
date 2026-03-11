@@ -1,1 +1,3 @@
-Welcome to the algorithms wiki!
+## Go Algorithms
+
+Some algorithms in go with notes
